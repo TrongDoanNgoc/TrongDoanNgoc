@@ -246,18 +246,18 @@ Activity for the date range below, updated by the repository's WakaTime workflow
 
 <!--START_SECTION:waka-->
 ```text
-From: 24 November 2026 - To: 01 December 2026
+From: 26 November 2026 - To: 03 December 2026
 
-Total Time: 24 hrs 38 mins
+Total Time: 6 hrs 21 mins
 
-Other         6 hrs 17 mins ██████░░░░░░░░░░░░░░░░░░   25.52 %
-Markdown      4 hrs 8 mins  ████░░░░░░░░░░░░░░░░░░░░   16.80 %
-TypeScript    3 hrs 15 mins ███░░░░░░░░░░░░░░░░░░░░░   13.19 %
-Dart          2 hrs 14 mins ██░░░░░░░░░░░░░░░░░░░░░░    9.10 %
-Bash          2 hrs 2 mins  ██░░░░░░░░░░░░░░░░░░░░░░    8.29 %
-JSON          1 hrs 43 mins ██░░░░░░░░░░░░░░░░░░░░░░    6.99 %
-Image (png)   1 hrs 24 mins █░░░░░░░░░░░░░░░░░░░░░░░    5.69 %
-YAML          1 hrs 22 mins █░░░░░░░░░░░░░░░░░░░░░░░    5.56 %
+Other        2 hrs 3 mins  ████████░░░░░░░░░░░░░░░░   32.46 %
+Dart         1 hrs 49 mins ███████░░░░░░░░░░░░░░░░░   28.74 %
+Markdown     1 hrs 5 mins  ████░░░░░░░░░░░░░░░░░░░░   17.29 %
+CSS          23 mins       █░░░░░░░░░░░░░░░░░░░░░░░    6.11 %
+Bash         19 mins       █░░░░░░░░░░░░░░░░░░░░░░░    5.14 %
+HTML         14 mins       █░░░░░░░░░░░░░░░░░░░░░░░    3.85 %
+TypeScript   12 mins       █░░░░░░░░░░░░░░░░░░░░░░░    3.20 %
+Text         11 mins       █░░░░░░░░░░░░░░░░░░░░░░░    3.01 %
 ```
 <!--END_SECTION:waka-->
 
