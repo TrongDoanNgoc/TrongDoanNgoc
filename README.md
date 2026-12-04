@@ -246,18 +246,7 @@ Activity for the date range below, updated by the repository's WakaTime workflow
 
 <!--START_SECTION:waka-->
 ```text
-From: 26 November 2026 - To: 03 December 2026
-
-Total Time: 6 hrs 21 mins
-
-Other        2 hrs 3 mins  ████████░░░░░░░░░░░░░░░░   32.46 %
-Dart         1 hrs 49 mins ███████░░░░░░░░░░░░░░░░░   28.74 %
-Markdown     1 hrs 5 mins  ████░░░░░░░░░░░░░░░░░░░░   17.29 %
-CSS          23 mins       █░░░░░░░░░░░░░░░░░░░░░░░    6.11 %
-Bash         19 mins       █░░░░░░░░░░░░░░░░░░░░░░░    5.14 %
-HTML         14 mins       █░░░░░░░░░░░░░░░░░░░░░░░    3.85 %
-TypeScript   12 mins       █░░░░░░░░░░░░░░░░░░░░░░░    3.20 %
-Text         11 mins       █░░░░░░░░░░░░░░░░░░░░░░░    3.01 %
+No coding activity this week.
 ```
 <!--END_SECTION:waka-->
 
