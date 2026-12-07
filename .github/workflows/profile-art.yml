@@ -1,4 +1,4 @@
-name: Lavender profile art
+name: Profile telemetry & art
 
 on:
   workflow_dispatch:
@@ -29,12 +29,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update-profile.py
-      - name: Generate lavender contribution snake
+      - name: Generate neural contribution snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: TrongDoanNgoc
           outputs: |
-            assets/github/snake.svg?color_snake=#f0abfc&color_dots=#271d39,#513a75,#815bb3,#ac87df,#d8b4fe
+            assets/github/snake.svg?color_snake=#38bdf8&color_dots=#151824,#2c2357,#513da8,#8b6cf6,#c4b5fd
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Respect reduced-motion preferences
@@ -70,7 +70,7 @@ jobs:
           if git diff --staged --quiet; then
             exit 0
           fi
-          git commit -m 'Refresh lavender profile artwork'
+          git commit -m 'Refresh profile telemetry artwork'
           for attempt in 1 2 3; do
             git pull --rebase origin main
             if git push origin HEAD:main; then

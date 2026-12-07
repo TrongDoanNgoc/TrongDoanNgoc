@@ -82,13 +82,13 @@ jobs:
           plugin_languages: true
           plugin_languages_limit: 6
           plugin_languages_details: percentage
-          plugin_languages_colors: '#c4b5fd, #f0abfc, #89ddff, #ac87df, #e9d5ff, #a5b4fc'
+          plugin_languages_colors: '#a78bfa, #38bdf8, #818cf8, #34d399, #c4b5fd, #e879f9'
           plugin_notable: true
           plugin_notable_from: all
           plugin_notable_repositories: true
           extras_css: |
-            svg { background: #171122; border-radius: 18px; }
-            * { --color-text: #f5f0ff; --color-text-muted: #c7bddb; --color-text-accent: #c4b5fd; }
+            svg { background: #0e1017; border-radius: 16px; border: 1px solid #232736; }
+            * { --color-text: #f4f4f6; --color-text-muted: #a1a7bb; --color-text-accent: #a78bfa; }
       - uses: actions/upload-artifact@v4
         with:
           name: widget-metrics
@@ -110,7 +110,7 @@ jobs:
           pattern: widget-*
           merge-multiple: true
           path: assets/widgets
-      - name: Apply lavender palette
+      - name: Apply Obsidian Neural palette
         run: python3 scripts/style-widgets.py
       - name: Refresh writing feed when configured
         if: vars.PROFILE_BLOG_FEED != ''

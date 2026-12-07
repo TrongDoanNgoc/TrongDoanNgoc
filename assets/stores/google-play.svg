@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="48" viewBox="0 0 168 48">
-  <rect x=".5" y=".5" width="167" height="47" rx="10" fill="#211a32" stroke="#49345f"/>
-  <g transform="translate(14,12)" fill="#ffffff">
-    <path d="M3.609 1.814 13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199 2.807 1.626a1 1 0 0 1 0 1.732l-2.808 1.626L15.206 12l2.492-2.492zM5.864 2.658 16.802 8.99l-2.303 2.303-8.635-8.635z"/>
-  </g>
-  <text x="46" y="31" fill="#ffffff" font-size="15" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Google Play</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="44" viewBox="0 0 168 44" role="img" aria-label="Google Play"><rect x=".75" y=".75" width="166.5" height="42.5" rx="10" fill="#0e1017" stroke="#353b52"/><g transform="translate(14,10) scale(.92)" fill="#f4f4f6"><path d="M3.609 1.814 13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199 2.807 1.626a1 1 0 0 1 0 1.732l-2.808 1.626L15.206 12l2.492-2.492zM5.864 2.658 16.802 8.99l-2.303 2.303-8.635-8.635z"/></g><text x="45" y="27.5" fill="#f4f4f6" font-size="14" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Google Play</text><text x="155" y="27" text-anchor="end" fill="#727992" font-size="11" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">↗</text></svg>

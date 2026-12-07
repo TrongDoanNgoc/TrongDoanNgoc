@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="48" viewBox="0 0 168 48">
-  <rect x=".5" y=".5" width="167" height="47" rx="10" fill="#211a32" stroke="#49345f"/>
-  <g transform="translate(14,12)" fill="none" stroke="#ffffff" stroke-width="1.6">
-    <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/>
-  </g>
-  <text x="46" y="31" fill="#ffffff" font-size="15" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">BiEdu Web</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="44" viewBox="0 0 162 44" role="img" aria-label="BiEdu Web"><rect x=".75" y=".75" width="160.5" height="42.5" rx="10" fill="#0e1017" stroke="#353b52"/><g transform="translate(14,10) scale(.92)" fill="none" stroke="#c4b5fd" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19M4.3 6.8h15.4M4.3 17.2h15.4"/></g><text x="45" y="27.5" fill="#f4f4f6" font-size="14" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">BiEdu Web</text><text x="149" y="27" text-anchor="end" fill="#727992" font-size="11" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">↗</text></svg>
